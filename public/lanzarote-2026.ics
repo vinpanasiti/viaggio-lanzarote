@@ -152,39 +152,38 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lz26-papagayo@vinxares.cc
 DTSTAMP:20261116T120000Z
-SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261204T100000
-DTEND;TZID=Atlantic/Canary:20261204T140000
+SEQUENCE:1
+DTSTART;TZID=Atlantic/Canary:20261204T143000
+DTEND;TZID=Atlantic/Canary:20261204T173000
 SUMMARY:🏖️ Playas de Papagayo
-DESCRIPTION:Parcheggio 3 €\, solo carta. Pranzo al sacco: in spiaggia non
-  ci sono servizi.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxa
- res.cc/#3
+DESCRIPTION:La mattina in hotel (lavoro). Parcheggio 3 €\, solo carta\, a
+ perto fino alle 19. In spiaggia non ci sono servizi: acqua e merenda da po
+ rtare.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxares.cc/#3
 LOCATION:Playa de Papagayo\, Lanzarote
 URL:https://viaggio-lanzarote.vinxares.cc/#3
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lz26-nord@vinxares.cc
+UID:lz26-playablanca@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261205T090000
-DTEND;TZID=Atlantic/Canary:20261205T170000
-SUMMARY:🗺️ Il nord: Jameos del Agua\, Mirador del Río\, Haría\, Jard
- ín de Cactus
-DESCRIPTION:Partenza verso le 9\, circa un’ora di auto. Jameos del Agua 1
- 0:00\, Mirador del Río\, pranzo ad Haría\, Jardín de Cactus (ultimo ing
- resso 16:30). Cueva de los Verdes solo con biglietto online.\n\nProgramma 
- del giorno: https://viaggio-lanzarote.vinxares.cc/#4
-LOCATION:Jameos del Agua\, Lanzarote
+DTSTART;TZID=Atlantic/Canary:20261205T153000
+DTEND;TZID=Atlantic/Canary:20261205T181500
+SUMMARY:⛰️ Montaña Roja e tramonto al faro di Pechiguera
+DESCRIPTION:Giornata a Playa Blanca. La mattina\, se vi va\, mercato di Mar
+ ina Rubicón (sabato 9-14). Salita facile alla Montaña Roja\, circa mezz
+ ’ora\, poi tramonto al faro di Pechiguera verso le 18.\n\nProgramma del 
+ giorno: https://viaggio-lanzarote.vinxares.cc/#4
+LOCATION:Montaña Roja\, Playa Blanca
 URL:https://viaggio-lanzarote.vinxares.cc/#4
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
 UID:lz26-teguise@vinxares.cc
 DTSTAMP:20261116T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;TZID=Atlantic/Canary:20261206T093000
-DTEND;TZID=Atlantic/Canary:20261206T130000
+DTEND;TZID=Atlantic/Canary:20261206T124500
 SUMMARY:🛍️ Mercato di Teguise
 DESCRIPTION:Mercato della domenica 9-14. Arrivare entro le 9:30 per il parc
  heggio. Pranzo a Teguise.\n\nProgramma del giorno: https://viaggio-lanzaro
@@ -194,15 +193,29 @@ URL:https://viaggio-lanzarote.vinxares.cc/#5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lz26-fondazione@vinxares.cc
+UID:lz26-cactus@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261206T143000
-DTEND;TZID=Atlantic/Canary:20261206T160000
+DTSTART;TZID=Atlantic/Canary:20261206T134500
+DTEND;TZID=Atlantic/Canary:20261206T144500
+SUMMARY:🌵 Jardín de Cactus
+DESCRIPTION:A Guatiza\, 15 minuti da Teguise. Tutti i giorni 10-17\, ultimo
+  ingresso 16:30. Gratis le bambine sotto i 7 anni.\n\nProgramma del giorno
+ : https://viaggio-lanzarote.vinxares.cc/#5
+LOCATION:Jardín de Cactus\, Guatiza
+URL:https://viaggio-lanzarote.vinxares.cc/#5
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:lz26-fondazione@vinxares.cc
+DTSTAMP:20261116T120000Z
+SEQUENCE:1
+DTSTART;TZID=Atlantic/Canary:20261206T151500
+DTEND;TZID=Atlantic/Canary:20261206T164500
 SUMMARY:🏛️ Fundación César Manrique
 DESCRIPTION:Tutti i giorni 10-17:30\, biglietteria fino alle 17:00\, 10 €
- . LagOmar opzionale.\n\nProgramma del giorno: https://viaggio-lanzarote.vi
- nxares.cc/#5
+ . A 15 minuti dal Jardín de Cactus.\n\nProgramma del giorno: https://viag
+ gio-lanzarote.vinxares.cc/#5
 LOCATION:Fundación César Manrique\, Taro de Tahíche
 URL:https://viaggio-lanzarote.vinxares.cc/#5
 TRANSP:TRANSPARENT
@@ -225,14 +238,13 @@ END:VEVENT
 BEGIN:VEVENT
 UID:lz26-libera@vinxares.cc
 DTSTAMP:20261116T120000Z
-SEQUENCE:0
+SEQUENCE:1
 DTSTART;TZID=Atlantic/Canary:20261208T093000
 DTEND;TZID=Atlantic/Canary:20261208T160000
-SUMMARY:⛴️ Giornata libera: Fuerteventura o Montaña Roja
+SUMMARY:⛴️ Giornata libera: Fuerteventura o hotel
 DESCRIPTION:Festa dell’Immacolata. Fuerteventura: traghetto Playa Blanca 
- → Corralejo\, 25-35 min\, e le dune. Oppure Montaña Roja e tramonto al 
- faro di Pechiguera.\n\nProgramma del giorno: https://viaggio-lanzarote.vin
- xares.cc/#7
+ → Corralejo\, 25-35 min\, e le dune. Oppure piscine e Playa Dorada\, sen
+ za auto.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxares.cc/#7
 LOCATION:Puerto de Playa Blanca
 URL:https://viaggio-lanzarote.vinxares.cc/#7
 TRANSP:TRANSPARENT
