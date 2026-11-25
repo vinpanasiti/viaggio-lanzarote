@@ -193,29 +193,15 @@ URL:https://viaggio-lanzarote.vinxares.cc/#5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lz26-cactus@vinxares.cc
-DTSTAMP:20261116T120000Z
-SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261206T134500
-DTEND;TZID=Atlantic/Canary:20261206T144500
-SUMMARY:🌵 Jardín de Cactus
-DESCRIPTION:A Guatiza\, 15 minuti da Teguise. Tutti i giorni 10-17\, ultimo
-  ingresso 16:30. Gratis le bambine sotto i 7 anni.\n\nProgramma del giorno
- : https://viaggio-lanzarote.vinxares.cc/#5
-LOCATION:Jardín de Cactus\, Guatiza
-URL:https://viaggio-lanzarote.vinxares.cc/#5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:lz26-fondazione@vinxares.cc
 DTSTAMP:20261116T120000Z
-SEQUENCE:1
-DTSTART;TZID=Atlantic/Canary:20261206T151500
-DTEND;TZID=Atlantic/Canary:20261206T164500
+SEQUENCE:2
+DTSTART;TZID=Atlantic/Canary:20261206T140000
+DTEND;TZID=Atlantic/Canary:20261206T153000
 SUMMARY:🏛️ Fundación César Manrique
 DESCRIPTION:Tutti i giorni 10-17:30\, biglietteria fino alle 17:00\, 10 €
- . A 15 minuti dal Jardín de Cactus.\n\nProgramma del giorno: https://viag
- gio-lanzarote.vinxares.cc/#5
+ . A 15 minuti da Teguise.\n\nProgramma del giorno: https://viaggio-lanzaro
+ te.vinxares.cc/#5
 LOCATION:Fundación César Manrique\, Taro de Tahíche
 URL:https://viaggio-lanzarote.vinxares.cc/#5
 TRANSP:TRANSPARENT
@@ -236,16 +222,17 @@ URL:https://viaggio-lanzarote.vinxares.cc/#6
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lz26-libera@vinxares.cc
+UID:lz26-aquapark@vinxares.cc
 DTSTAMP:20261116T120000Z
-SEQUENCE:1
-DTSTART;TZID=Atlantic/Canary:20261208T093000
-DTEND;TZID=Atlantic/Canary:20261208T160000
-SUMMARY:⛴️ Giornata libera: Fuerteventura o hotel
-DESCRIPTION:Festa dell’Immacolata. Fuerteventura: traghetto Playa Blanca 
- → Corralejo\, 25-35 min\, e le dune. Oppure piscine e Playa Dorada\, sen
- za auto.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxares.cc/#7
-LOCATION:Puerto de Playa Blanca
+SEQUENCE:0
+DTSTART;TZID=Atlantic/Canary:20261208T103000
+DTEND;TZID=Atlantic/Canary:20261208T170000
+SUMMARY:💦 Parco acquatico del Tagoro
+DESCRIPTION:Festa dell’Immacolata: giornata in hotel\, senza auto. Piscin
+ e per bambini con scivoli e kids club. Orari e temperatura dell’acqua da
+  chiedere alla reception.\n\nProgramma del giorno: https://viaggio-lanzaro
+ te.vinxares.cc/#7
+LOCATION:Gran Castillo Tagoro Family & Fun\, Playa Blanca
 URL:https://viaggio-lanzarote.vinxares.cc/#7
 TRANSP:TRANSPARENT
 END:VEVENT
