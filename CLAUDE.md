@@ -55,3 +55,10 @@ Ogni push su `main` ripubblica il sito tramite Cloudflare Workers Builds.
   permette di modificarle o cancellarle). Se Access viene disattivato, togliere anche i codici.
 - L'array `DAYS` è in ordine di data: spostare un giorno significa spostare il blocco.
 - Le tratte (`legs`) usano `H` per l'hotel e `<track><n>` per le tappe (es. `blu2`).
+
+## Preferenze della famiglia (per liste, consigli e programma)
+
+- Vincenzo veste sempre pantaloni lunghi, canottiera sotto e polo sopra.
+- Niente magliette anti-UV per le bambine: usano crema solare 50+. Sono del sud Italia, abituati al sole.
+- Mattine con calma: niente appuntamenti prima delle 11:30.
+- Niente eventi nel calendario: il programma sta solo sul sito.
