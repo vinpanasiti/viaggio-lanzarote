@@ -46,7 +46,7 @@ SEQUENCE:1
 DTSTART;TZID=Europe/Rome:20261117T090000
 DTEND;TZID=Europe/Rome:20261117T091500
 SUMMARY:Lanzarote: prenotare Timanfaya
-DESCRIPTION:Comprare online il biglietto per sabato 5/12 alle 10:30 (gratis
+DESCRIPTION:Comprare online il biglietto per sabato 5/12 alle 12:00 (gratis
   le bambine sotto i 7 anni).\n\nProgramma del giorno: https://viaggio-lanz
  arote.vinxares.cc/
 URL:https://viaggio-lanzarote.vinxares.cc/
@@ -132,21 +132,21 @@ BEGIN:VEVENT
 UID:lz26-timanfaya@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261205T103000
-DTEND;TZID=Atlantic/Canary:20261205T120000
+DTSTART;TZID=Atlantic/Canary:20261205T120000
+DTEND;TZID=Atlantic/Canary:20261205T133000
 SUMMARY:🌋 Timanfaya\, Montañas del Fuego
-DESCRIPTION:Biglietto online con orario: senza non si entra. Prima\, alle 9
- :30\, i dromedari all’Echadero de los Camellos. Dopo\, pranzo a El Diabl
- o (12-16\, senza prenotazione)\, poi El Golfo\, Los Hervideros e Salinas d
- e Janubio.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxares.cc/
- #4
+DESCRIPTION:Biglietto online con orario (fascia delle 12:00): presentarsi 1
+ 5 minuti prima. Dopo\, pranzo a El Diablo (12-16\, senza prenotazione)\, d
+ romedari all’Echadero entro le 15:30\, poi El Golfo\, Los Hervideros e S
+ alinas de Janubio al tramonto.\n\nProgramma del giorno: https://viaggio-la
+ nzarote.vinxares.cc/#4
 LOCATION:Montañas del Fuego\, Timanfaya
 URL:https://viaggio-lanzarote.vinxares.cc/#4
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Partenza per Timanfaya: prima i dromedari
-TRIGGER:-PT1H30M
+DESCRIPTION:Partenza per Timanfaya alle 11:15
+TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
