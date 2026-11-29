@@ -132,20 +132,20 @@ BEGIN:VEVENT
 UID:lz26-timanfaya@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261205T120000
-DTEND;TZID=Atlantic/Canary:20261205T133000
+DTSTART;TZID=Atlantic/Canary:20261205T114500
+DTEND;TZID=Atlantic/Canary:20261205T131500
 SUMMARY:🌋 Timanfaya\, Montañas del Fuego
-DESCRIPTION:Biglietto online con orario (fascia delle 12:00): presentarsi 1
- 5 minuti prima. Dopo\, pranzo a El Diablo (12-16\, senza prenotazione)\, d
- romedari all’Echadero entro le 15:30\, poi El Golfo\, Los Hervideros e S
- alinas de Janubio al tramonto.\n\nProgramma del giorno: https://viaggio-la
- nzarote.vinxares.cc/#4
+DESCRIPTION:Prenotato: ordine 202600294003\, 2 adulti e 2 bambini. Essere l
+ ì alle 11:30. Dopo\, pranzo a El Diablo (12-16\, senza prenotazione)\, dr
+ omedari all’Echadero entro le 15:30\, poi El Golfo\, Los Hervideros e Sa
+ linas de Janubio al tramonto.\n\nProgramma del giorno: https://viaggio-lan
+ zarote.vinxares.cc/#4
 LOCATION:Montañas del Fuego\, Timanfaya
 URL:https://viaggio-lanzarote.vinxares.cc/#4
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Partenza per Timanfaya alle 11:15
+DESCRIPTION:Partenza per Timanfaya alle 11:00
 TRIGGER:-PT1H
 END:VALARM
 END:VEVENT
