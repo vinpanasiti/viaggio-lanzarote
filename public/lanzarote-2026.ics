@@ -46,9 +46,9 @@ SEQUENCE:1
 DTSTART;TZID=Europe/Rome:20261117T090000
 DTEND;TZID=Europe/Rome:20261117T091500
 SUMMARY:Lanzarote: prenotare Timanfaya
-DESCRIPTION:Comprare online il biglietto per giovedì 3/12 alle 10:30 (grat
- is le bambine sotto i 7 anni).\n\nProgramma del giorno: https://viaggio-la
- nzarote.vinxares.cc/
+DESCRIPTION:Comprare online il biglietto per sabato 5/12 alle 10:30 (gratis
+  le bambine sotto i 7 anni).\n\nProgramma del giorno: https://viaggio-lanz
+ arote.vinxares.cc/
 URL:https://viaggio-lanzarote.vinxares.cc/
 TRANSP:OPAQUE
 BEGIN:VALARM
@@ -132,16 +132,16 @@ BEGIN:VEVENT
 UID:lz26-timanfaya@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261203T103000
-DTEND;TZID=Atlantic/Canary:20261203T120000
+DTSTART;TZID=Atlantic/Canary:20261205T103000
+DTEND;TZID=Atlantic/Canary:20261205T120000
 SUMMARY:🌋 Timanfaya\, Montañas del Fuego
 DESCRIPTION:Biglietto online con orario: senza non si entra. Prima\, alle 9
  :30\, i dromedari all’Echadero de los Camellos. Dopo\, pranzo a El Diabl
  o (12-16\, senza prenotazione)\, poi El Golfo\, Los Hervideros e Salinas d
  e Janubio.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxares.cc/
- #2
+ #4
 LOCATION:Montañas del Fuego\, Timanfaya
-URL:https://viaggio-lanzarote.vinxares.cc/#2
+URL:https://viaggio-lanzarote.vinxares.cc/#4
 TRANSP:OPAQUE
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -167,15 +167,15 @@ BEGIN:VEVENT
 UID:lz26-playablanca@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
-DTSTART;TZID=Atlantic/Canary:20261205T153000
-DTEND;TZID=Atlantic/Canary:20261205T181500
+DTSTART;TZID=Atlantic/Canary:20261203T153000
+DTEND;TZID=Atlantic/Canary:20261203T181500
 SUMMARY:⛰️ Montaña Roja e tramonto al faro di Pechiguera
-DESCRIPTION:Giornata a Playa Blanca. La mattina\, se vi va\, mercato di Mar
- ina Rubicón (sabato 9-14). Salita facile alla Montaña Roja\, circa mezz
- ’ora\, poi tramonto al faro di Pechiguera verso le 18.\n\nProgramma del 
- giorno: https://viaggio-lanzarote.vinxares.cc/#4
+DESCRIPTION:Giornata a Playa Blanca. La mattina piscina o Marina Rubicón. 
+ Salita facile alla Montaña Roja\, circa mezz’ora\, poi tramonto al faro
+  di Pechiguera verso le 18.\n\nProgramma del giorno: https://viaggio-lanza
+ rote.vinxares.cc/#2
 LOCATION:Montaña Roja\, Playa Blanca
-URL:https://viaggio-lanzarote.vinxares.cc/#4
+URL:https://viaggio-lanzarote.vinxares.cc/#2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
