@@ -179,45 +179,31 @@ URL:https://viaggio-lanzarote.vinxares.cc/#2
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lz26-teguise@vinxares.cc
+UID:lz26-relax@vinxares.cc
 DTSTAMP:20261116T120000Z
-SEQUENCE:1
-DTSTART;TZID=Atlantic/Canary:20261206T093000
-DTEND;TZID=Atlantic/Canary:20261206T124500
-SUMMARY:🛍️ Mercato di Teguise
-DESCRIPTION:Mercato della domenica 9-14. Arrivare entro le 9:30 per il parc
- heggio. Pranzo a Teguise.\n\nProgramma del giorno: https://viaggio-lanzaro
- te.vinxares.cc/#5
-LOCATION:Teguise\, Lanzarote
+SEQUENCE:0
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:😎 Relax in hotel
+DESCRIPTION:Giornata di riposo. Se vi va\, passeggiata fino al Castillo de 
+ las Coloradas.\n\nProgramma del giorno: https://viaggio-lanzarote.vinxares
+ .cc/#5
+LOCATION:Playa Blanca
 URL:https://viaggio-lanzarote.vinxares.cc/#5
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
-UID:lz26-fondazione@vinxares.cc
-DTSTAMP:20261116T120000Z
-SEQUENCE:2
-DTSTART;TZID=Atlantic/Canary:20261206T140000
-DTEND;TZID=Atlantic/Canary:20261206T153000
-SUMMARY:🏛️ Fundación César Manrique
-DESCRIPTION:Tutti i giorni 10-17:30\, biglietteria fino alle 17:00\, 10 €
- . A 15 minuti da Teguise.\n\nProgramma del giorno: https://viaggio-lanzaro
- te.vinxares.cc/#5
-LOCATION:Fundación César Manrique\, Taro de Tahíche
-URL:https://viaggio-lanzarote.vinxares.cc/#5
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
-UID:lz26-bambine@vinxares.cc
+UID:lz26-nord@vinxares.cc
 DTSTAMP:20261116T120000Z
 SEQUENCE:0
 DTSTART;TZID=Atlantic/Canary:20261207T100000
-DTEND;TZID=Atlantic/Canary:20261207T140000
-SUMMARY:🦁 Rancho Texas oppure sottomarino
-DESCRIPTION:Una delle due: Rancho Texas Lanzarote Park (Puerto del Carmen\,
-  9:30-17:30) oppure Submarine Safaris (Puerto Calero\, da prenotare). Poi 
- La Geria e la Bodega El Grifo.\n\nProgramma del giorno: https://viaggio-la
- nzarote.vinxares.cc/#6
-LOCATION:Rancho Texas Lanzarote Park\, Puerto del Carmen
+DTEND;TZID=Atlantic/Canary:20261207T183000
+SUMMARY:🗺️ Il nord di Manrique
+DESCRIPTION:Fondazione César Manrique 10:45\, pranzo ad Haría 12:30\, Mir
+ ador del Río 14:15\, Cueva de los Verdes 15:30 (biglietto online)\, Jameo
+ s del Agua 16:30\, rientro verso le 18:30.\n\nProgramma del giorno: https:
+ //viaggio-lanzarote.vinxares.cc/#6
+LOCATION:Fundación César Manrique\, Taro de Tahíche
 URL:https://viaggio-lanzarote.vinxares.cc/#6
 TRANSP:TRANSPARENT
 END:VEVENT
